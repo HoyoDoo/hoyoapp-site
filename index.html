@@ -16,12 +16,19 @@
         .neon-text {
             text-shadow: 0 0 20px rgba(255, 20, 147, 0.7), 0 0 40px rgba(255, 20, 147, 0.3);
         }
+        .gold-glow {
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.7), 0 0 40px rgba(255, 215, 0, 0.25);
+        }
         .discord-glow {
             text-shadow: 0 0 20px rgba(88, 101, 242, 0.8), 0 0 40px rgba(88, 101, 242, 0.35);
         }
         .neon-border {
             box-shadow: 0 0 25px rgba(255, 20, 147, 0.35), inset 0 0 15px rgba(255, 20, 147, 0.15);
             border: 1px solid rgba(255, 20, 147, 0.5);
+        }
+        .gold-border {
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.28), inset 0 0 15px rgba(255, 215, 0, 0.12);
+            border: 1px solid rgba(255, 215, 0, 0.55);
         }
         .discord-border {
             box-shadow: 0 0 25px rgba(88, 101, 242, 0.35), inset 0 0 15px rgba(88, 101, 242, 0.15);
@@ -106,23 +113,23 @@
 </head>
 <body class="selection:bg-pink-500 selection:text-white">
 
-<!-- NAVBAR -->
+    <!-- NAVBAR -->
     <header class="fixed top-0 left-0 right-0 z-40 bg-black/60 backdrop-blur-md border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
             <div class="flex items-center gap-2 shrink-0">
                 <span class="text-xl xl:text-2xl font-extrabold tracking-tight text-white whitespace-nowrap">♡ Hoyo<span class="text-pink-500">App</span></span>
-                <span class="text-[11px] bg-[#5865F2]/25 text-[#9AA4FF] border border-[#5865F2]/50 px-2.5 py-0.5 rounded-full font-semibold whitespace-nowrap">v10.0.6 DISCORD</span>
+                <span class="text-[11px] bg-yellow-500/20 text-yellow-300 border border-yellow-500/50 px-2.5 py-0.5 rounded-full font-semibold whitespace-nowrap">v11.1 HOLIDAY 🎄</span>
             </div>
 
-            <nav class="hidden lg:flex items-center gap-4 xl:gap-6 text-xs xl:text-sm font-medium text-gray-300">
+            <nav class="hidden lg:flex items-center gap-4 xl:gap-5 text-xs xl:text-sm font-medium text-gray-300">
                 <a href="#showcase" class="hover:text-pink-400 transition whitespace-nowrap">Showcase</a>
                 <a href="#creators" class="hover:text-pink-400 transition whitespace-nowrap">Creators</a>
                 <a href="#real-social" class="hover:text-pink-400 transition flex items-center gap-1.5 whitespace-nowrap">
                     <span class="live-dot"></span> Leaderboards
                 </a>
-                <a href="#comments" class="hover:text-pink-400 transition whitespace-nowrap">💬 Comments</a>
-                <a href="#discord-cogoon" class="hover:text-[#9AA4FF] transition text-[#9AA4FF] font-semibold whitespace-nowrap">👾 Discord & Co-Goon</a>
-                <a href="#features" class="hover:text-pink-400 transition whitespace-nowrap">Features</a>
+                <a href="#community-update" class="hover:text-yellow-300 transition text-yellow-300 font-semibold whitespace-nowrap">🎄 Gift &amp; Polls</a>
+                <a href="#discord-cogoon" class="hover:text-[#9AA4FF] transition text-[#9AA4FF] font-semibold whitespace-nowrap">👾 Discord &amp; Co-Goon</a>
+                <a href="#categories" class="hover:text-pink-400 transition whitespace-nowrap">26+ Channels</a>
                 <a href="#install" class="hover:text-pink-400 transition whitespace-nowrap">Install</a>
             </nav>
 
@@ -132,40 +139,40 @@
         </div>
     </header>
 
-<!-- HERO SECTION -->
+    <!-- HERO SECTION -->
     <section class="relative pt-36 pb-20 px-6 overflow-hidden">
         <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[550px] h-[550px] bg-pink-600/20 rounded-full blur-[140px] pointer-events-none"></div>
 
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
             <div>
-		<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-pink-500/10 border border-pink-500/30 text-pink-400 text-xs font-bold mb-6">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-yellow-500/10 border border-yellow-500/40 text-yellow-300 text-xs font-bold mb-6">
                     <span class="live-dot shrink-0"></span>
-                    <span class="leading-snug">100% REAL GOON SOCIAL NETWORK • Live Comments 💬, Follows 👥, Edged ♥ &amp; Cums 💦</span>
+                    <span class="leading-snug">NEW UPDATE • Daily Community Bookmarks 🌍, Live Polls 🗳️, 5 New Channels &amp; Steam Injector Gift🎄</span>
                 </div>
                 <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
                     The First True <span class="text-pink-500 neon-text">Goon Social Network</span>.
                 </h1>
                 <p class="text-gray-400 text-lg mb-6 leading-relaxed">
-                    More than just a video feed—<strong class="text-white">HoyoApp is a living, breathing social network built for gooners</strong>. Scroll through 21+ channels & 2TB+ of curated clips, <strong class="text-pink-400">post live comments 💬</strong> on any video, interact with <strong class="text-white">31,000+ real users and creators</strong>, and upload your own goon gems! Every <strong class="text-pink-400">Comment 💬</strong>, <strong class="text-pink-400">+ Follow 👥</strong>, <strong class="text-pink-400">Edged Like ♥</strong>, and <strong class="text-pink-400">Cum Tribute 💦</strong> is synced in real time across the entire community 🏆.
+                    More than just a video feed—<strong class="text-white">HoyoApp is a living, breathing social network built for gooners</strong>. Scroll through <strong class="text-white">26+ channels</strong> (now including <strong class="text-pink-400">WuWa 🌊, Pokemon ⚡, NTR 💔, Femdom 🎀 &amp; HentaiFemdom 💕</strong>) &amp; 2TB+ of curated clips, share <strong class="text-yellow-300">Daily Community Bookmarks 🌍</strong> to unlock your <strong class="text-green-400">Free Steam Injector</strong>, vote in <strong class="text-pink-400">Live Polls 🗳️</strong>, and interact with <strong class="text-white">31,000+ real users and creators</strong> in real time 🏆.
                 </p>
 
                 <!-- REAL SOCIAL PROOF PILLS (4 COLONNES) -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-                    <div class="glass-card px-3.5 py-3 rounded-2xl border border-pink-500/50 text-center bg-pink-500/10">
-                        <div class="text-pink-400 font-extrabold text-base">💬 Comments</div>
-                        <div class="text-[11px] text-gray-300">Real-time chat & reactions on every clip</div>
+                    <div class="glass-card px-3.5 py-3 rounded-2xl border border-yellow-500/50 text-center bg-yellow-500/10">
+                        <div class="text-yellow-300 font-extrabold text-base">🌍 Bookmarks</div>
+                        <div class="text-[11px] text-gray-300">Share 1 pack/day + unlock Christmas Gift 🎄</div>
                     </div>
-                    <div class="glass-card px-3.5 py-3 rounded-2xl border border-white/10 text-center">
-                        <div class="text-pink-400 font-extrabold text-base">👥 Follows</div>
-                        <div class="text-[11px] text-gray-400">Subscribe & watch your Following feed</div>
+                    <div class="glass-card px-3.5 py-3 rounded-2xl border border-pink-500/50 text-center bg-pink-500/10">
+                        <div class="text-pink-400 font-extrabold text-base">🗳️ Live Polls</div>
+                        <div class="text-[11px] text-gray-300">Vote on the next category added</div>
                     </div>
                     <div class="glass-card px-3.5 py-3 rounded-2xl border border-pink-500/30 text-center">
-                        <div class="text-pink-400 font-extrabold text-base">♥ Live Edged</div>
-                        <div class="text-[11px] text-gray-400">Per-video & creator likes + Top 200</div>
+                        <div class="text-pink-400 font-extrabold text-base">💬 Comments</div>
+                        <div class="text-[11px] text-gray-400">Real-time chat &amp; reactions on every clip</div>
                     </div>
                     <div class="glass-card px-3.5 py-3 rounded-2xl border border-pink-500/40 text-center">
                         <div class="text-pink-400 font-extrabold text-base">💦 Cum Count</div>
-                        <div class="text-[11px] text-gray-400">+1 live tribute button & Top Rankings</div>
+                        <div class="text-[11px] text-gray-400">+1 live tribute button &amp; Top Rankings</div>
                     </div>
                 </div>
 
@@ -180,7 +187,7 @@
                         <span>💳 YouPay</span>
                     </a>
                 </div>
-                <p class="text-xs text-gray-500 mt-4">Requires Android 8.0+ • Discord OAuth2 Hub • 30-Player Co-Goon Rooms • Live Comments • Zero Fake Bots</p>
+                <p class="text-xs text-gray-500 mt-4">Requires Android 8.0+ • 26+ Channels • Daily Community Bookmarks • Live Polls • Steam Injector Gift 🎄 • 30-Player Co-Goon Rooms</p>
             </div>
 
             <!-- HERO PHONE MOCKUP INTERACTIF (3 VIDÉOS MP4 AU CLIC) -->
@@ -245,7 +252,6 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
-            
             <div class="flex flex-col items-center">
                 <div class="showcase-phone w-full max-w-[220px] mb-4">
                     <video src="demo-rglight.mp4" autoplay loop muted playsinline class="w-full h-full object-cover"></video>
@@ -259,7 +265,7 @@
                     <video src="demo-wallpaper.mp4" autoplay loop muted playsinline class="w-full h-full object-cover"></video>
                 </div>
                 <h3 class="font-bold text-sm text-white">Thousands of pop ups !🖼️</h3>
-                <p class="text-[11px] text-gray-400 text-center mt-1 px-1">Spam your screen with pics & gifs during your feed.</p>
+                <p class="text-[11px] text-gray-400 text-center mt-1 px-1">Spam your screen with pics &amp; gifs during your feed.</p>
             </div>
 
             <div class="flex flex-col items-center">
@@ -267,7 +273,7 @@
                     <video src="demo-profile.mp4" autoplay loop muted playsinline class="w-full h-full object-cover"></video>
                 </div>
                 <h3 class="font-bold text-sm text-white">Real Social Profiles 💕</h3>
-                <p class="text-[11px] text-gray-400 text-center mt-1 px-1">Live Followers, Edged & Cum counts + direct X/Twitter link.</p>
+                <p class="text-[11px] text-gray-400 text-center mt-1 px-1">Live Followers, Edged &amp; Cum counts + direct X/Twitter link.</p>
             </div>
 
             <div class="flex flex-col items-center">
@@ -285,7 +291,6 @@
                 <h3 class="font-bold text-sm text-white">GoonCards 🌀</h3>
                 <p class="text-[11px] text-gray-400 text-center mt-1 px-1">Unlock secret GoonCards captions every 10 Edged likes!</p>
             </div>
-
         </div>
     </section>
 
@@ -297,7 +302,7 @@
                     REAL COMMUNITY • NOT SIMULATED
                 </div>
                 <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
-                    Upload Your Videos & Climb The <span class="text-pink-500 neon-text">Live Rankings</span>.
+                    Upload Your Videos &amp; Climb The <span class="text-pink-500 neon-text">Live Rankings</span>.
                 </h2>
                 <p class="text-gray-300 text-base mb-6 leading-relaxed">
                     HoyoApp isn't a fake simulator with generated accounts—it's a <strong class="text-white">real social platform</strong>. Get your own verified Creator Profile on HoyoFeed, read <strong class="text-pink-400">💬 Live Comments</strong> on your videos, watch your <strong class="text-pink-400">👥 Followers</strong>, <strong class="text-pink-400">♥ Edged Likes</strong>, and <strong class="text-pink-400">🥛 Cum Tributes</strong> grow in real time, and send thousands of users straight to your socials. <strong class="text-pink-400">(Click the profile card on the right to preview 10 real profiles!)</strong>
@@ -307,7 +312,7 @@
                     <div class="flex items-start gap-3.5">
                         <div class="w-8 h-8 rounded-full bg-pink-500/20 border border-pink-500 flex items-center justify-center text-sm shrink-0 mt-0.5">🏆</div>
                         <div>
-                            <h4 class="font-bold text-white text-sm">Real-Time Comments, Followers, Edged & Cum Badges</h4>
+                            <h4 class="font-bold text-white text-sm">Real-Time Comments, Followers, Edged &amp; Cum Badges</h4>
                             <p class="text-xs text-gray-400 mt-0.5">Every time someone comments on your clip, follows you, edges to your video, or taps the 💦 Cum button, your public counters and leaderboard rank update immediately across the entire community.</p>
                         </div>
                     </div>
@@ -321,18 +326,16 @@
                     <div class="flex items-start gap-3.5">
                         <div class="w-8 h-8 rounded-full bg-pink-500/20 border border-pink-500 flex items-center justify-center text-sm shrink-0 mt-0.5">💕</div>
                         <div>
-                            <h4 class="font-bold text-white text-sm">Dedicated Profile Grid, Directory (🌐) & "Following" Feed</h4>
-                            <p class="text-xs text-gray-400 mt-0.5">Users can search your name in the Creator Directory, see the exact ♥ Edged & 🥛 Cum score on every thumbnail, and watch your uploads in their Following tab.</p>
+                            <h4 class="font-bold text-white text-sm">Dedicated Profile Grid, Directory (🌐) &amp; "Following" Feed</h4>
+                            <p class="text-xs text-gray-400 mt-0.5">Users can search your name in the Creator Directory, see the exact ♥ Edged &amp; 🥛 Cum score on every thumbnail, and watch your uploads in their Following tab.</p>
                         </div>
                     </div>
                 </div>
-
             </div>
 
             <!-- CONTENEUR INTERACTIF AVEC ANIMATION AU CLIC -->
             <div class="flex flex-col items-center">
                 <div class="relative w-full max-w-md mx-auto h-[380px] group cursor-pointer select-none" onclick="cycleProfileImage()">
-                    
                     <!-- FICHE ARRIÈRE 2 -->
                     <div id="backCard2" class="absolute inset-0 rounded-3xl overflow-hidden glass-card border border-pink-500/25 transition-all duration-500 ease-out transform group-hover:translate-x-7 group-hover:translate-y-6 group-hover:rotate-3 opacity-15 group-hover:opacity-35 brightness-75 blur-[0.5px] shadow-xl">
                         <img src="hover-bg-2.png" alt="Hover Background Profile 2" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop'">
@@ -346,7 +349,7 @@
                     <!-- FICHE PRINCIPALE (10 profils) -->
                     <div id="mainProfileCard" class="absolute inset-0 rounded-3xl overflow-hidden glass-card neon-border transition-all duration-300 ease-out transform group-hover:scale-[1.02] shadow-2xl z-10 bg-zinc-950">
                         <img id="mainProfileImg" src="creator-preview-1.png" alt="Main Creator Profile" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        
+
                         <div class="hidden w-full h-full flex-col justify-between p-7 bg-zinc-950">
                             <div class="flex items-center justify-between border-b border-white/10 pb-5">
                                 <div class="flex items-center gap-4">
@@ -370,7 +373,6 @@
                             </div>
                         </div>
                     </div>
-
                 </div>
 
                 <!-- Petit badge indicateur sous la pile de cartes -->
@@ -439,7 +441,7 @@
                     <span>NO FAKE ACCOUNTS • NO SIMULATED NUMBERS • 100% REAL USERS</span>
                 </div>
                 <h2 class="text-3xl md:text-5xl font-extrabold mb-4">
-                    Real Profiles. Real <span class="text-pink-500 neon-text">Comments, Followers, Edged & Cum Counts</span>.
+                    Real Profiles. Real <span class="text-pink-500 neon-text">Comments, Followers, Edged &amp; Cum Counts</span>.
                 </h2>
                 <p class="text-gray-300 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
                     Unlike basic offline apps that fake social interactions with random numbers, HoyoApp is powered by a <strong class="text-white">real-time cloud backend</strong>. When you post a <strong class="text-pink-400">💬 Comment</strong>, tap <strong class="text-pink-400">💦 Cum</strong>, double-tap to <strong class="text-pink-400">♥ Edge</strong>, or <strong class="text-pink-400">+ Follow</strong> a creator, their stats update globally for every single user on the app!
@@ -452,7 +454,7 @@
                     <div class="glass-card p-6 rounded-3xl border border-pink-500/30">
                         <div class="flex items-center gap-3 mb-2">
                             <span class="text-2xl">💦🥛</span>
-                            <h3 class="text-lg font-extrabold text-white">Live Cum Tribute Button & Top 200</h3>
+                            <h3 class="text-lg font-extrabold text-white">Live Cum Tribute Button &amp; Top 200</h3>
                         </div>
                         <p class="text-xs text-gray-300 leading-relaxed">
                             Finished to a creator's video? Tap the <strong class="text-pink-400">💦 Cum</strong> button on the right action bar to trigger a splash animation and permanently add <strong class="text-white">+1 Cum</strong> to that video and creator's public profile!
@@ -462,7 +464,7 @@
                     <div class="glass-card p-6 rounded-3xl border border-white/10">
                         <div class="flex items-center gap-3 mb-2">
                             <span class="text-2xl">💬♥</span>
-                            <h3 class="text-lg font-extrabold text-white">Interactive Video Comments & Likes</h3>
+                            <h3 class="text-lg font-extrabold text-white">Interactive Video Comments &amp; Likes</h3>
                         </div>
                         <p class="text-xs text-gray-300 leading-relaxed">
                             Tap <strong class="text-pink-400">💬</strong> on any video to read what other gooners wrote, like their comments, or post your own reaction with your custom avatar!
@@ -638,7 +640,7 @@
                     <span>REAL-TIME COMMUNITY INTERACTION</span>
                 </div>
                 <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
-                    Comment, React & Edge <span class="text-pink-500 neon-text">Together in Real-Time</span>.
+                    Comment, React &amp; Edge <span class="text-pink-500 neon-text">Together in Real-Time</span>.
                 </h2>
                 <p class="text-gray-300 text-base mb-6 leading-relaxed">
                     Gooning is better when you're not alone. Every single video on HoyoFeed features a <strong class="text-white">live TikTok-style Comment Section 💬</strong>! Share your thoughts, drop instant emoji reactions while edging, see what other gooners are saying, and interact directly with your favorite creators.
@@ -652,12 +654,12 @@
                     </div>
                     <div class="glass-card p-5 rounded-2xl border border-white/10">
                         <div class="text-xl mb-1.5">👤🖼️</div>
-                        <h4 class="font-bold text-white text-sm">Custom Pseudo & Avatar Sync</h4>
+                        <h4 class="font-bold text-white text-sm">Custom Pseudo &amp; Avatar Sync</h4>
                         <p class="text-xs text-gray-400 mt-1">Set your username and custom profile picture once in the Submit Feed settings—they automatically appear on every comment you post!</p>
                     </div>
                     <div class="glass-card p-5 rounded-2xl border border-white/10">
                         <div class="text-xl mb-1.5">🏆🔥</div>
-                        <h4 class="font-bold text-white text-sm">Top 200 "Most Liked" & "Most Cums"</h4>
+                        <h4 class="font-bold text-white text-sm">Top 200 "Most Liked" &amp; "Most Cums"</h4>
                         <p class="text-xs text-gray-400 mt-1">Every video tracks its own individual ♥ Edged and 💦 Cum score. Browse the dedicated Top 200 tabs to watch the most tributed videos!</p>
                     </div>
                 </div>
@@ -741,7 +743,152 @@
         </div>
     </section>
 
-    <!-- 👾👯‍♂️ NOUVELLE SECTION v10.0.6 : DISCORD COMMUNITY HUB, 30-PLAYER CO-GOON ROOMS & BOOKMARK SHARING -->
+    <!-- 🎄🌍🗳️ NOUVELLE SECTION v11.1 : DAILY COMMUNITY BOOKMARKS, LIVE POLLS & STEAM INJECTOR GIFT -->
+    <section id="community-update" class="py-20 px-6 relative overflow-hidden border-b border-yellow-500/25 bg-gradient-to-b from-yellow-950/15 via-black to-black">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center">
+            <!-- Texte explicatif (7 colonnes) -->
+            <div class="md:col-span-7">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-yellow-500/15 border border-yellow-500/40 text-yellow-300 text-xs font-bold mb-4">
+                    <span class="live-dot"></span>
+                    <span>NEW IN v11.1 • COMMUNITY BOOKMARKS, LIVE POLLS &amp; HOLIDAY GIFT</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
+                    Share <span class="text-yellow-300 gold-glow">Daily Bookmarks</span>, Vote in <span class="text-pink-500 neon-text">Live Polls</span> &amp; Claim Your <span class="text-green-400">Steam Injector Gift</span>.
+                </h2>
+                <p class="text-gray-300 text-base mb-6 leading-relaxed">
+                    Every user—no Discord account required—can now publish <strong class="text-white">1 Bookmark Collection per day</strong> to the public community feed and import other users' favorite packs in 1 tap. Plus, shape the future of HoyoApp with <strong class="text-pink-400">in-app Live Polls 🗳️</strong> and unlock a special <strong class="text-green-400">Steam Injector Gift 🎁</strong> the moment you share your first pack!
+                </p>
+
+                <div class="grid sm:grid-cols-3 gap-4">
+                    <div class="glass-card p-5 rounded-2xl border border-yellow-500/40">
+                        <div class="text-xl mb-1.5">🌍🔖</div>
+                        <h4 class="font-bold text-white text-sm">Daily Community Bookmarks</h4>
+                        <p class="text-xs text-gray-400 mt-1">Open 🔖 Bookmarks → Community Bookmarks to share 1 curated playlist per day with everyone or import other users' collections instantly.</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl border border-pink-500/40">
+                        <div class="text-xl mb-1.5">🗳️📊</div>
+                        <h4 class="font-bold text-white text-sm">Next Category Live Polls</h4>
+                        <p class="text-xs text-gray-400 mt-1">Vote directly inside HoyoApp on which new channel gets added next—complete with real-time percentage bars synced across the community!</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl border border-green-500/40">
+                        <div class="text-xl mb-1.5">🎄🎁</div>
+                        <h4 class="font-bold text-white text-sm">Free Christmas Gift</h4>
+                        <p class="text-xs text-gray-400 mt-1">Share at least 1 bookmark pack with the community to automatically unlock your special holiday gift inside the <strong class="text-green-400">Steam Injector Gift</strong> tab!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aperçu visuel interactif / Live Poll + Community Bookmarks + Christmas Gift (5 colonnes) -->
+            <div class="md:col-span-5 space-y-4">
+                <!-- Carte Christmas Gift -->
+                <div class="glass-card rounded-3xl p-4 border border-green-500/50 bg-gradient-to-r from-green-500/15 via-[#101614] to-pink-500/15 shadow-xl select-none">
+                    <div class="flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-green-500/20 border border-green-400 flex items-center justify-center text-2xl shrink-0">🎄</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-white">Steam Injector Gift 🎁</div>
+                                <div class="text-[11px] text-gray-300">Share 1 Bookmark pack to unlock your gift!</div>
+                            </div>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-green-400 text-black text-[11px] font-extrabold shrink-0">Unlocked ✓</span>
+                    </div>
+                </div>
+
+                <!-- Carte Daily Community Bookmarks -->
+                <div class="glass-card rounded-3xl gold-border overflow-hidden bg-[#0E0E15] p-4 space-y-2.5 select-none">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+                        <span class="font-extrabold text-sm text-yellow-300">🌍 Community Bookmarks (Daily)</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded-full bg-yellow-500/20 text-yellow-300 font-bold">1 Pack / Day</span>
+                    </div>
+                    <div class="flex items-center justify-between p-2.5 rounded-2xl bg-white/[0.04] border border-yellow-500/25">
+                        <div>
+                            <div class="text-xs font-bold text-white">🔖 GachaQueens</div>
+                            <div class="text-[10px] text-gray-400">by @Nill23 • 42 videos • 12m ago</div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-xl bg-pink-500 text-white text-[10px] font-bold">📥 Import</span>
+                    </div>
+                    <div class="flex items-center justify-between p-2.5 rounded-2xl bg-white/[0.04] border border-yellow-500/25">
+                        <div>
+                            <div class="text-xs font-bold text-white">🔖 GoonSlopp🩷🩷</div>
+                            <div class="text-[10px] text-gray-400">by @Gooner_914 • 68 videos • 1h ago</div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-xl bg-pink-500 text-white text-[10px] font-bold">📥 Import</span>
+                    </div>
+                </div>
+
+                <!-- Carte Live Community Poll (Synchronisée en direct avec poll.json + Cloudflare) -->
+                <div class="glass-card rounded-3xl neon-border overflow-hidden bg-[#101018] p-4 space-y-3 select-none">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+                        <div class="flex items-center gap-2">
+                            <span class="live-dot"></span>
+                            <span id="webPollTitle" class="font-extrabold text-sm text-white">🗳️ Next Category Poll</span>
+                        </div>
+                        <span id="webPollTotal" class="text-[10px] text-pink-300 font-bold">Live Results</span>
+                    </div>
+                    <div id="webPollOptions" class="space-y-2">
+                        <!-- Fallback par défaut (remplacé automatiquement par les vrais résultats live) -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs"><span class="font-bold text-white">Vote directly inside HoyoApp ♡</span><span class="text-pink-400 font-bold">Live</span></div>
+                            <div class="w-full h-1.5 rounded-full bg-white/10 overflow-hidden"><div class="h-full bg-pink-500 rounded-full" style="width: 68%"></div></div>
+                        </div>
+                    </div>
+                    <div class="text-[10px] text-gray-400 text-center pt-1">Cast your vote inside the app in <strong class="text-pink-400">🔖 Bookmarks → Next Category Poll</strong>!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        async function fetchLiveCommunityPoll() {
+            const titleEl = document.getElementById("webPollTitle");
+            const totalEl = document.getElementById("webPollTotal");
+            const optionsEl = document.getElementById("webPollOptions");
+            try {
+                const ts = Date.now();
+                const pollRes = await fetch(`https://raw.githubusercontent.com/HoyoDoo/my-wallpaper-remote/main/poll.json?t=${ts}`);
+                if (!pollRes.ok) return;
+                const poll = await pollRes.json();
+                if (!poll || poll.active === false || !Array.isArray(poll.options) || poll.options.length === 0) return;
+
+                if (poll.title) titleEl.textContent = poll.title;
+
+                let counts = {};
+                try {
+                    const statsRes = await fetch(`https://api.hoyodoo.uk/?poll_action=results&id=${encodeURIComponent(poll.id || "poll_1")}&t=${ts}`);
+                    if (statsRes.ok) {
+                        const statsData = await statsRes.json();
+                        if (statsData && statsData.counts) counts = statsData.counts;
+                    }
+                } catch (_) {}
+
+                const totalVotes = poll.options.reduce((sum, _, idx) => sum + (parseInt(counts[String(idx)], 10) || 0), 0);
+                totalEl.textContent = `${totalVotes.toLocaleString()} votes`;
+
+                const maxCount = Math.max(1, ...poll.options.map((_, idx) => parseInt(counts[String(idx)], 10) || 0));
+
+                optionsEl.innerHTML = poll.options.slice(0, 5).map((label, idx) => {
+                    const count = parseInt(counts[String(idx)], 10) || 0;
+                    const pct = totalVotes > 0 ? Math.round((count * 100) / totalVotes) : 0;
+                    const isLeader = count > 0 && count === maxCount;
+                    return `
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs">
+                                <span class="${isLeader ? 'font-extrabold text-pink-300' : 'font-semibold text-gray-200'}">${isLeader ? '👑 ' : ''}${label}</span>
+                                <span class="text-gray-400 font-bold">${pct}% (${count})</span>
+                            </div>
+                            <div class="w-full h-1.5 rounded-full bg-white/10 overflow-hidden">
+                                <div class="h-full rounded-full ${isLeader ? 'bg-pink-500' : 'bg-pink-500/50'}" style="width: ${count > 0 ? Math.max(3, pct) : 0}%"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+            } catch (_) {}
+        }
+
+        document.addEventListener("DOMContentLoaded", fetchLiveCommunityPoll);
+    </script>
+
+    <!-- 👾👯‍♂️ SECTION : DISCORD COMMUNITY HUB, 30-PLAYER CO-GOON ROOMS & BOOKMARK SHARING -->
     <section id="discord-cogoon" class="py-20 px-6 relative overflow-hidden border-b border-[#5865F2]/25 bg-gradient-to-b from-[#5865F2]/15 via-black to-black">
         <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center">
             <!-- Aperçu visuel statique du Discord Community Hub & Co-Goon Room (5 colonnes) -->
@@ -773,7 +920,7 @@
                                     <span class="font-bold text-sm text-white truncate">KuroNeko</span>
                                     <span class="px-2 py-0.5 rounded-full bg-pink-500/20 text-pink-400 text-[10px] font-bold shrink-0">Looking for Co-Goon 👯‍♂️</span>
                                 </div>
-                                <div class="text-[11px] text-gray-400 truncate">@kuroneko_99 • 📺 Watching Hentai 🌸</div>
+                                <div class="text-[11px] text-gray-400 truncate">@kuroneko_99 • 📺 Watching WuWa 🌊</div>
                             </div>
                         </div>
                         <div class="grid grid-cols-2 gap-2 text-center text-[11px] font-bold">
@@ -781,7 +928,7 @@
                             <div class="py-1.5 rounded-xl bg-[#00FF66] text-black">👯‍♂️ Join (14/30)</div>
                         </div>
                         <div class="py-1.5 px-2.5 rounded-xl bg-yellow-500/15 border border-yellow-500/40 text-yellow-300 text-[11px] font-bold text-center">
-                            🔖 Import Pinned Bookmarks: "Favorites <3"
+                            🔖 Import Pinned Bookmarks: "Favorites &lt;3"
                         </div>
                     </div>
 
@@ -829,10 +976,10 @@
             <div class="md:col-span-7 order-1 md:order-2">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#5865F2]/20 border border-[#5865F2]/50 text-[#9AA4FF] text-xs font-bold mb-4">
                     <span class="live-dot"></span>
-                    <span>NEW IN v10.0.6 • DISCORD INTEGRATION & CO-GOON PARTY</span>
+                    <span>DISCORD INTEGRATION &amp; CO-GOON PARTY</span>
                 </div>
                 <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
-                    Connect <span class="text-[#7E8BFF] discord-glow">Discord</span>, Host <span class="text-green-400">30 Gooners Rooms</span> & Share Bookmarks.
+                    Connect <span class="text-[#7E8BFF] discord-glow">Discord</span>, Host <span class="text-green-400">30 Gooners Rooms</span> &amp; Share Bookmarks.
                 </h2>
                 <p class="text-gray-300 text-base mb-6 leading-relaxed">
                     Open <strong class="text-white">🔖 My Bookmarks</strong> to log in with your real <strong class="text-[#9AA4FF]">Discord account</strong>! See which gooners are currently online with their real Discord avatars, add friends on Discord in one tap, jump into a live <strong class="text-green-400">30-player synchronized feed</strong>, or import your friends' favorite Bookmark playlists straight into your app.
@@ -842,17 +989,17 @@
                     <div class="glass-card p-5 rounded-2xl border border-[#5865F2]/40">
                         <div class="text-xl mb-1.5">👾🟢</div>
                         <h4 class="font-bold text-white text-sm">Discord Hub</h4>
-                        <p class="text-xs text-gray-400 mt-1">Sign in with Discord to display your avatar, Online/Offline status, live watching channel, mood tag, and 1-tap Add Friend & Room Invites.</p>
+                        <p class="text-xs text-gray-400 mt-1">Sign in with Discord to display your avatar, Online/Offline status, live watching channel, mood tag, and 1-tap Add Friend &amp; Room Invites.</p>
                     </div>
                     <div class="glass-card p-5 rounded-2xl border border-green-500/40">
                         <div class="text-xl mb-1.5">👯‍♂️💬</div>
                         <h4 class="font-bold text-white text-sm">30 Co-Goon Rooms</h4>
-                        <p class="text-xs text-gray-400 mt-1">Host or join a live session with up to 30 users! Whenever the host swipes, everyone's feed syncs automatically—complete with Live Room Chat & quick reactions.</p>
+                        <p class="text-xs text-gray-400 mt-1">Host or join a live session with up to 30 users! Whenever the host swipes, everyone's feed syncs automatically—complete with Live Room Chat &amp; quick reactions.</p>
                     </div>
                     <div class="glass-card p-5 rounded-2xl border border-yellow-500/40">
                         <div class="text-xl mb-1.5">🔖📤</div>
-                        <h4 class="font-bold text-white text-sm">Pin & Share Bookmark Packs</h4>
-                        <p class="text-xs text-gray-400 mt-1">Turn any Bookmark collection into a short <code class="text-yellow-300">HOYO-XXXX</code> code that you can share with any other users</p>
+                        <h4 class="font-bold text-white text-sm">Pin &amp; Share Bookmark Packs</h4>
+                        <p class="text-xs text-gray-400 mt-1">Turn any Bookmark collection into a short <code class="text-yellow-300">HOYO-XXXX</code> code or publish 1 daily pack publicly for everyone to import.</p>
                     </div>
                 </div>
             </div>
@@ -863,37 +1010,37 @@
     <section id="features" class="py-20 px-6 max-w-6xl mx-auto">
         <div class="text-center mb-16">
             <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Complete <span class="text-pink-500">Goon Social Network</span> Experience</h2>
-            <p class="text-gray-400 max-w-xl mx-auto text-sm">Real-time community comments, creator profiles, live leaderboards, discord integration, 30-player Co-Goon rooms, live comments, and creator leaderboards!</p>
+            <p class="text-gray-400 max-w-xl mx-auto text-sm">Daily Community Bookmarks, Live Polls, Christmas Gift, Discord Hub, 30-player Co-Goon rooms, live comments, and creator leaderboards!</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
+            <div class="glass-card p-7 rounded-3xl border-yellow-500/50">
+                <div class="text-3xl mb-4">🌍🎄</div>
+                <h3 class="text-lg font-bold mb-2 text-yellow-300">Daily Bookmarks &amp; Steam Injector Gift</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Share 1 Bookmark collection per day publicly with everyone, import community packs in 1 tap, export <code class="text-yellow-300">HOYO-XXXX</code> codes, and unlock your free Steam Injector Gift 🎁!
+                </p>
+            </div>
+
+            <div class="glass-card p-7 rounded-3xl border-pink-500/50">
+                <div class="text-3xl mb-4">🗳️📊</div>
+                <h3 class="text-lg font-bold mb-2 text-pink-400">Live Community Polls</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Decide what comes next on HoyoFeed! Vote directly in-app on upcoming categories and watch live community results update in real time.
+                </p>
+            </div>
+
             <div class="glass-card p-7 rounded-3xl border-[#5865F2]/50">
-                <div class="text-3xl mb-4">👾🟢</div>
-                <h3 class="text-lg font-bold mb-2 text-[#9AA4FF]">Official Discord Hub & Invites</h3>
+                <div class="text-3xl mb-4">👾👯‍♂️</div>
+                <h3 class="text-lg font-bold mb-2 text-[#9AA4FF]">Discord Hub &amp; 30-Player Rooms</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
-                    Connect with Discord to show your real avatar, online/offline status, current channel, and mood—add friends on Discord or send instant in-app Room invites!
-                </p>
-            </div>
-
-            <div class="glass-card p-7 rounded-3xl border-green-500/40">
-                <div class="text-3xl mb-4">👯‍♂️💬</div>
-                <h3 class="text-lg font-bold mb-2 text-green-400">30 Co-Goon Party Rooms</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Scroll the exact same feed together in real time with up to 30 gooners! Features automatic host video sync, live room chat, and instant reaction chips.
-                </p>
-            </div>
-
-            <div class="glass-card p-7 rounded-3xl border-yellow-500/40">
-                <div class="text-3xl mb-4">🔖📤</div>
-                <h3 class="text-lg font-bold mb-2 text-yellow-400">Share, Pin & Import Bookmarks</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Export any playlist into a shareable <code class="text-yellow-300">HOYO-XXXX</code> Discord code, pin your favorite pack onto your Discord Hub card, and import friends' collections in 1 tap.
+                    Connect Discord for real avatars, online/offline status &amp; invites, and scroll the exact same feed together in 30-player Co-Goon Rooms with live chat!
                 </p>
             </div>
 
             <div class="glass-card p-7 rounded-3xl border-pink-500/40">
                 <div class="text-3xl mb-4">💬💦</div>
-                <h3 class="text-lg font-bold mb-2 text-pink-400">Live Comments, Cums & Edged Stats</h3>
+                <h3 class="text-lg font-bold mb-2 text-pink-400">Live Comments, Cums &amp; Edged Stats</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     100% real social network synced in the cloud. Comment on any video 💬, tap 💦 Cum to tribute a creator, double-tap to ♥ Edge, or + Follow—and check the live 3-tab Leaderboard anytime!
                 </p>
@@ -901,7 +1048,7 @@
 
             <div class="glass-card p-7 rounded-3xl border-pink-500/40">
                 <div class="text-3xl mb-4">🏆🔥</div>
-                <h3 class="text-lg font-bold mb-2 text-pink-400">Top 200 Most Liked & Most Cums</h3>
+                <h3 class="text-lg font-bold mb-2 text-pink-400">Top 200 Most Liked &amp; Most Cums</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Browse dedicated Top 200 feeds ranked in real time by the community's most Edged ♥ and most Tributed 💦 videos, plus our Smart Unseen discovery algorithm.
                 </p>
@@ -909,7 +1056,7 @@
 
             <div class="glass-card p-7 rounded-3xl">
                 <div class="text-3xl mb-4">🔔🖼️</div>
-                <h3 class="text-lg font-bold mb-2">Daily Notifications & Wallpapers</h3>
+                <h3 class="text-lg font-bold mb-2">Daily Notifications &amp; Wallpapers</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Never miss a session! HoyoApp pushes daily customized alerts to your device and automatically updates your phone's background with fresh community wallpapers every single day.
                 </p>
@@ -917,7 +1064,7 @@
 
             <div class="glass-card p-7 rounded-3xl">
                 <div class="text-3xl mb-4">🚦🥛</div>
-                <h3 class="text-lg font-bold mb-2">Red / Green Light & Cum Rush</h3>
+                <h3 class="text-lg font-bold mb-2">Red / Green Light &amp; Cum Rush</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Stroke on Neon Green, freeze on Crimson Red, and survive surprise 250 BPM "Cum Rush" events every 5–10 minutes that hijack your feed with climax clips!
                 </p>
@@ -925,7 +1072,7 @@
 
             <div id="lovense" class="glass-card p-7 rounded-3xl">
                 <div class="text-3xl mb-4">💗🎸</div>
-                <h3 class="text-lg font-bold mb-2">Lovense Sync & Fap/Plap Hero</h3>
+                <h3 class="text-lg font-bold mb-2">Lovense Sync &amp; Fap/Plap Hero</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Link your Lovense toy locally (Auto-Port Scan included) or play interactive rhythm challenges like Fap Hero 🎸 and Plap Hero ♠️👑 synced to the beat!
                 </p>
@@ -933,7 +1080,7 @@
 
             <div class="glass-card p-7 rounded-3xl">
                 <div class="text-3xl mb-4">💾🎁</div>
-                <h3 class="text-lg font-bold mb-2">Drive Filler, GoonCards & Popups</h3>
+                <h3 class="text-lg font-bold mb-2">Drive Filler, GoonCards &amp; Popups</h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Unlock collectible GoonCards every 10 likes, flood your gallery with Drive Filler, overlay 60 FPS Hypno Spirals, and trigger floating screen popups.
                 </p>
@@ -944,12 +1091,20 @@
     <!-- CATEGORIES MARQUEE -->
     <section id="categories" class="py-16 bg-white/[0.02] border-y border-white/5 px-6">
         <div class="max-w-5xl mx-auto text-center">
-            <h3 class="text-2xl font-extrabold mb-3">21+ Curated Channels, Top 200 Feeds & Category Mixer 🔀 <span class="text-pink-500">+ Hundreds of Accounts Posting Content Everyday 🔥</span></h3>
-            <p class="text-gray-400 text-sm mb-8">Combine multiple categories together, explore the Top 200 Most Liked / Most Cums tabs, or browse daily uploads from hundreds of active community creators!</p>
+            <h3 class="text-2xl font-extrabold mb-3">26+ Curated Channels, Top 200 Feeds &amp; Category Mixer 🔀 <span class="text-pink-500">+ Hundreds of Accounts Posting Content Everyday 🔥</span></h3>
+            <p class="text-gray-400 text-sm mb-8">Now featuring <strong class="text-white">WuWa 🌊, Pokemon ⚡, NTR 💔, Fem 🎀 &amp; HFem 💕</strong>! Combine multiple categories together, explore the Top 200 tabs, or vote in the Live Poll for what's next.</p>
             <div class="flex flex-wrap justify-center gap-2.5">
                 <span class="px-4 py-2 rounded-full bg-pink-500/20 border border-pink-500 text-xs font-bold text-pink-300">🔥 Hundreds of Accounts Posting Daily</span>
                 <span class="px-4 py-2 rounded-full bg-pink-500/20 border border-pink-500 text-xs font-bold text-pink-300">Most Liked ♥ (Top 200)</span>
                 <span class="px-4 py-2 rounded-full bg-pink-500/20 border border-pink-500 text-xs font-bold text-pink-300">Most Cums 💦 (Top 200)</span>
+
+                <!-- NOUVELLES CATÉGORIES MISES EN AVANT -->
+                <span class="px-4 py-2 rounded-full bg-yellow-500/15 border border-yellow-400/60 text-xs font-bold text-yellow-300">NEW • WuWa 🌊</span>
+                <span class="px-4 py-2 rounded-full bg-yellow-500/15 border border-yellow-400/60 text-xs font-bold text-yellow-300">NEW • Pokemon ⚡</span>
+                <span class="px-4 py-2 rounded-full bg-yellow-500/15 border border-yellow-400/60 text-xs font-bold text-yellow-300">NEW • NTR 💔</span>
+                <span class="px-4 py-2 rounded-full bg-yellow-500/15 border border-yellow-400/60 text-xs font-bold text-yellow-300">NEW • Femdom 🎀</span>
+                <span class="px-4 py-2 rounded-full bg-yellow-500/15 border border-yellow-400/60 text-xs font-bold text-yellow-300">NEW • HentaiFemdom 💕</span>
+
                 <span class="px-4 py-2 rounded-full bg-pink-500/15 border border-pink-500/40 text-xs font-bold">Hentai 🌸</span>
                 <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs">Hypno 🌀</span>
                 <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs">Porn 👅</span>
@@ -990,8 +1145,8 @@
             </div>
             <div class="glass-card p-6 rounded-2xl">
                 <div class="w-10 h-10 rounded-full bg-pink-500 text-white font-bold flex items-center justify-center mx-auto mb-4">3</div>
-                <h4 class="font-bold mb-2">Join the Live Community</h4>
-                <p class="text-xs text-gray-400">Connect your Discord 👾, jump into 30-player Co-Goon Rooms 👯‍♂️, post live comments 💬, share Bookmark packs, and sync your toys!</p>
+                <h4 class="font-bold mb-2">Join, Vote &amp; Claim Your Gift 🎄</h4>
+                <p class="text-xs text-gray-400">Share a daily Bookmark pack to unlock your Christmas Gift 🎁, vote in the Live Poll 🗳️, connect Discord 👾, and join 30-player Co-Goon Rooms!</p>
             </div>
         </div>
     </section>
